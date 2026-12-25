@@ -1,0 +1,6 @@
+{
+  "name": "GPSS Kurfi — School Website & Management System",
+  "description": "Official school website and integrated digital management system for Government Pilot Secondary School Kurfi, Katsina State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
